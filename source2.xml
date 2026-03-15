@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+   <person>
+      <name>nathan</name>
+      <height>73.12</height>
+      <weight>188.45</weight>
+   </person>
+   <person>
+      <name>bianca</name>
+      <height>63.84</height>
+      <weight>115.72</weight>
+   </person>
+   <person>
+      <name>damien</name>
+      <height>71.47</height>
+      <weight>174.31</weight>
+   </person>
+   <person>
+      <name>elena</name>
+      <height>65.96</height>
+      <weight>129.58</weight>
+   </person>
+</data>

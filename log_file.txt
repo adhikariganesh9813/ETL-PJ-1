@@ -1,0 +1,8 @@
+2026-03-15-16:35:16,ETL Started
+2026-03-15-16:35:16,Extraction Started
+2026-03-15-16:35:16,Extraction Ended
+2026-03-15-16:35:16,Transformtion Started
+2026-03-15-16:35:16,Transformtion Ended
+2026-03-15-16:35:16,Loading Started
+2026-03-15-16:35:16,Loading Ended
+2026-03-15-16:35:16,ETL Success!

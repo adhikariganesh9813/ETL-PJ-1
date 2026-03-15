@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+   <person>
+      <name>simona</name>
+      <height>57.90</height>
+      <weight>122.37</weight>
+   </person>
+   <person>
+      <name>jake</name>
+      <height>62.78</height>
+      <weight>121.67</weight>
+   </person>
+   <person>
+      <name>cinnti</name>
+      <height>62.49</height>
+      <weight>147.45</weight>
+   </person>
+   <person>
+      <name>ivana</name>
+      <height>63.62</height>
+      <weight>124.14</weight>
+   </person>
+</data>
